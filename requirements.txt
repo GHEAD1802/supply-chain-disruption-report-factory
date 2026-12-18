@@ -1,0 +1,2 @@
+# Core pipeline uses only the Python standard library (sqlite3, csv, json, html).
+# No third-party packages are required to run the project or its tests.
