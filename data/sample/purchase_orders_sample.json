@@ -1,0 +1,122 @@
+[
+  {
+    "po_id": "PO-000001",
+    "supplier_name_raw": "NORTH STAR",
+    "supplier_id_hint": "SUP-033",
+    "product_id": "SKU-0025",
+    "quantity": 3523,
+    "unit_cost": 106.62,
+    "order_date": "2026-11-21",
+    "promised_date": "2026-12-11",
+    "expedited": false,
+    "_schema_version": "v2"
+  },
+  {
+    "po_id": "PO-000002",
+    "supplier_name_raw": "Silver-Path Ltd.",
+    "supplier_id_hint": "SUP-052",
+    "product_id": "SKU-0076",
+    "quantity": 3378,
+    "unit_cost": 17.61,
+    "order_date": "2026-09-30",
+    "promised_date": "2026-10-22",
+    "expedited": false,
+    "_schema_version": "v2"
+  },
+  {
+    "po_id": "PO-000003",
+    "supplier_name_raw": "  true peak  ",
+    "supplier_id_hint": "SUP-039",
+    "product_id": "SKU-0015",
+    "quantity": 2723,
+    "unit_cost": 183.81,
+    "order_date": "2026-10-16",
+    "promised_date": "2026-10-25",
+    "expedited": false,
+    "_schema_version": "v2"
+  },
+  {
+    "po_id": "PO-000004",
+    "supplier_name_raw": "Rapid Link, Ltd",
+    "supplier_id_hint": "SUP-040",
+    "product_id": "SKU-0040",
+    "quantity": 2230,
+    "unit_cost": 16.05,
+    "order_date": "2026-10-19",
+    "promised_date": "2026-11-17",
+    "expedited": false,
+    "_schema_version": "v2"
+  },
+  {
+    "po_id": "PO-000005",
+    "supplier_name_raw": "Pioneer  Leaf Inc.",
+    "supplier_id_hint": "SUP-055",
+    "product_id": "SKU-0031",
+    "quantity": 563,
+    "unit_cost": 138.93,
+    "order_date": "2026-10-18",
+    "promised_date": "2026-11-22",
+    "expedited": false,
+    "_schema_version": "v2"
+  },
+  {
+    "po_id": "PO-000006",
+    "supplier_name_raw": "ATLAS LEAF",
+    "supplier_id_hint": "SUP-012",
+    "product_id": "SKU-0028",
+    "quantity": 1437,
+    "unit_cost": 182.44,
+    "order_date": "2026-09-18",
+    "promised_date": "2026-10-22",
+    "expedited": false,
+    "_schema_version": "v2"
+  },
+  {
+    "po_id": "PO-000007",
+    "supplier_name_raw": "APEX GATE",
+    "supplier_id_hint": "SUP-059",
+    "product_id": "SKU-0107",
+    "quantity": 4987,
+    "unit_cost": 193.11,
+    "order_date": "2026-09-28",
+    "promised_date": "2026-10-18",
+    "expedited": false,
+    "_schema_version": "v2"
+  },
+  {
+    "po_id": "PO-000008",
+    "supplier_name_raw": "Ever-Forge LLC",
+    "supplier_id_hint": "SUP-015",
+    "product_id": "SKU-0063",
+    "quantity": 570,
+    "unit_cost": 154.38,
+    "order_date": "2026-11-13",
+    "promised_date": "2026-12-09",
+    "expedited": false,
+    "_schema_version": "v2"
+  },
+  {
+    "po_id": "PO-000009",
+    "supplier_name_raw": "GOLDEN PEAK",
+    "supplier_id_hint": "SUP-009",
+    "product_id": "SKU-0057",
+    "quantity": 3133,
+    "unit_cost": 110.06,
+    "order_date": "2026-09-23",
+    "promised_date": "2026-10-25",
+    "expedited": true,
+    "_schema_version": "v2"
+  },
+  {
+    "po_id": "PO-000010",
+    "supplier_name_raw": "  apex gate  ",
+    "supplier_id_hint": "SUP-059",
+    "product_id": "SKU-0059",
+    "quantity": 4086,
+    "unit_cost": 122.37,
+    "order_date": "2026-10-27",
+    "promised_date": "2026-11-16",
+    "expedited": false,
+    "_schema_version": "v2"
+  }
+]

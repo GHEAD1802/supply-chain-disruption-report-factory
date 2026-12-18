@@ -1,0 +1,11 @@
+signal_id,signal_type,port,region,severity,start_date,end_date,source
+SIG-000001,customs_delay,Port Granite,South America,0.071,2026-11-01,2026-11-07,news_wire
+SIG-000002,heatwave,Port Aurora,North America,0.038,2026-10-13,2026-10-25,weather_feed
+SIG-000003,storm,Port Beacon,Europe,0.337,2026-10-20,2026-10-21,port_authority
+SIG-000004,strike,Port Granite,South Asia,0.139,2026-10-30,2026-11-02,weather_feed
+SIG-000005,heatwave,Port Granite,North America,0.358,2026-09-27,2026-10-08,port_authority
+SIG-000006,strike,Port Aurora,Europe,0.158,2026-10-17,2026-10-28,port_authority
+SIG-000007,strike,Port Harbor,Southeast Asia,0.155,2026-09-17,2026-09-27,port_authority
+SIG-000008,strike,Port Ember,East Asia,0.15,2026-10-02,2026-10-03,news_wire
+SIG-000009,heatwave,Port Ember,South Asia,0.299,2026-10-12,2026-10-23,news_wire
+SIG-000010,factory_outage,Port Cobalt,South America,0.243,2026-09-21,2026-09-22,news_wire

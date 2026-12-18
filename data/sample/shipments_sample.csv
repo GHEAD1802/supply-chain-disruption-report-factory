@@ -1,0 +1,11 @@
+shipment_id,po_id,port,ship_date,eta,status,delay_days
+SHP-000001,PO-000001,Port Beacon,2026-11-24,2026-12-13,delivered,2
+SHP-000002,PO-000002,Port Cobalt,2026-10-03,2026-10-22,delivered,0
+SHP-000003,PO-000003,Port Cobalt,2026-10-19,2026-10-27,delivered,2
+SHP-000004,PO-000004,Port Delta,2026-10-22,2026-11-23,delivered,6
+SHP-000005,PO-000005,Port Falcon,2026-10-21,2026-11-22,delivered,0
+SHP-000006,PO-000006,Port Cobalt,2026-09-21,2026-10-22,delivered,0
+SHP-000007,PO-000007,Port Harbor,2026-10-01,2026-11-02,delivered,15
+SHP-000008,PO-000009,Port Aurora,2026-09-26,2026-10-25,delivered,0
+SHP-000009,PO-000010,Port Harbor,2026-10-30,2026-12-08,delivered,22
+SHP-000010,PO-000011,Port Harbor,2026-10-17,2026-11-16,delivered,16
